@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Employee Dashboard</h2>
+    <p style="text-align:center;">Welcome, Employee</p>
+
+    <div class="actions">
+        <button onclick="viewMyData()">👤 My Profile</button>
+        <button onclick="showChangePassword()">🔐 Change Password</button>
+        <button onclick="logout()" style="background:#e74a3b;">🚪 Logout</button>
+    </div>
+
+    <hr>
+
+    <div id="result" class="result-box">
+        <p style="text-align:center;color:#888;">Select an action above</p>
+    </div>
+
+</div>
+
+<script src="api.js"></script>
+<script src="employee.js"></script>
+
+</body>
+</html>
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Dashboard</title>
+</head>
+<body>
+
+<h2>Employee Dashboard</h2>
+
+<button onclick="viewMyData()">View My Data</button>
+
+<br><br>
+
+<input type="password" id="newPassword" placeholder="New Password">
+<button onclick="changePassword()">Change Password</button>
+
+<br><br>
+
+<button onclick="logout()">Logout</button>
+
+<h3>Result:</h3>
+<pre id="result"></pre>
+
+<script src="employee.js"></script>
+
+</body>
+</html> -->

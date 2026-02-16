@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Admin Dashboard</h2>
+    <p style="text-align:center;">Welcome, Admin</p>
+
+    <!-- ACTION BUTTONS -->
+    <div class="actions">
+        <button onclick="viewAll()">📋 View All Users</button>
+        <button onclick="logout()" style="background:#e74a3b;">🚪 Logout</button>
+    </div>
+
+    <hr>
+
+    <!-- SEARCH SECTION -->
+    <div class="search-section">
+        <div>
+            <input type="number" id="searchId" placeholder="Enter ID">
+            <button onclick="viewById()"> Search By ID</button>
+        </div>
+
+        <div>
+            <input type="text" id="searchCity" placeholder="Enter City">
+            <button onclick="viewByCity()"> Search By City</button>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- ADMIN OPERATIONS -->
+    <div class="admin-ops">
+        <div>
+            <input type="number" id="deleteId" placeholder="User ID to delete">
+            <button onclick="deleteUser()" style="background:#e74a3b;">🗑 Delete User</button>
+        </div>
+
+        <div>
+            <input type="number" id="updateId" placeholder="User ID to update">
+            <button onclick="showUpdateForm()"> Update User</button>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- RESULT AREA -->
+    <div id="result" class="result-box">
+        <p style="text-align:center;color:#888;">Admin operations output will appear here</p>
+    </div>
+
+</div>
+
+<script src="api.js"></script>
+<script src="admin.js"></script>
+
+</body>
+</html>
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+</head>
+<body>
+
+<h2>Admin Dashboard</h2>
+
+<button onclick="viewAll()">View All Users</button>
+
+<br><br>
+
+<input type="number" id="searchId" placeholder="Enter ID">
+<button onclick="viewById()">View By ID</button>
+
+<br><br>
+
+<input type="text" id="searchCity" placeholder="Enter City">
+<button onclick="viewByCity()">View By City</button>
+
+<br><br>
+
+<button onclick="logout()">Logout</button>
+
+<h3>Result:</h3>
+<pre id="result"></pre>
+
+<script src="admin.js"></script>
+
+</body>
+</html> -->
